@@ -1,0 +1,128 @@
+<!DOCTYPE HTML>
+<HTML>
+    <head> 
+        <style>
+            button{ 
+                
+                background-color:bisque;
+            }
+            body{
+                display: flex;
+               box-sizing:border-box;
+               justify-content: center;
+               align-items:center;
+               min-height: 100vh;
+                background-image: url(login\ image.jpg);
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+            a{text-decoration-line: none;
+                color:brown;
+                font-size: 16px;
+            }
+            .remember-forget{
+                font-weight: 400;
+                font-size: x-large;
+            }
+            .border{
+                width:500px;
+                background-color:transparent;
+                 
+            }
+            .border h1{
+                font-size: 50px;
+                text-align:center;
+                color: black;
+            }
+            .border .input-box{
+                position: relative ;
+                width:100%;
+                height :50px;
+                margin: 30px 0 0 0;
+            }
+            .input-box input{
+                width:99%;
+                height:100%;
+                background:transparent;
+                border:none;
+                border:2px solid black;
+                border-radius: 40px;
+            }
+            .input-box input{
+                width:99%;
+                height:100%;
+                background:transparent;
+                border:none;
+                border:2px solid black;
+                border-radius: 40px;
+            }
+            .input ::placeholder{
+                color:black;
+            }
+            .input-box i{
+                position:absolute;
+                right:20px;
+                top:50%;
+                transform: translateY(-50%);
+                font-size: 20px;
+                color:black;
+                
+            }
+            .border .remember-forget{
+                display:flex;
+                justify-content: space-between;
+                font-size: 16px;
+                margin-bottom: 15px;
+
+            }
+            .remember-forget label input{
+                accent-color:white ;
+                margin-right: 3px;
+            }
+          .border .button{
+        width:100%;
+        height:45px;
+        background-color:white;
+        border:none;
+        outline:none;
+        border-radius: 40px;
+        box-shadow: 0 0 10px rgba(0 ,0, 0 ,0.1);
+        cursor: pointer;
+        font-size: 16px;
+        color:white;
+        font-weight: 600;
+}
+     p{
+        text-align: center;
+     }</style>
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    </head>
+    <body><!--for make at a centre use of vh -->
+
+         <title>login</title>
+         <div class="border">
+         <form id="loginform
+         ">
+            <h1>LOGIN</h1>
+          <DIV class="input-box"><input TYPE="text" id="loginUsername" placeholder="Username" required="">
+            <i class='bx bxs-user'></i><br></DIV>
+
+           <DIV class="input-box"><INPUT TYPE="PASSWORD" id="loginPassword"  placeholder="password" required="">
+            <i class='bx bxs-lock-alt' ></i><BR></DIV>
+            <div class="remember-forget">
+            <label><input type="checkbox"> remember me</label></div>
+            
+            <button TYPE="submit" class="button"><a href="online learning center.html">LOGIN</a></button>
+            <div class="'register-link">
+                <p>Don't have an account?
+              <A HREF="sign 1  for library.html" target="_blank">SIGN UP</A></p></div>
+         </form>
+        </div>
+         <script src="login.js"></script>
+
+    </body>
+</HTML>
+
+
+    

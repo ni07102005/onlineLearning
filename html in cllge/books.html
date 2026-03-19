@@ -1,0 +1,304 @@
+<!doctype html>
+<html>
+    <head>
+        <title>books store</title>
+        <link rel="stylesheet"href="style for book.css">
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+        <style>
+            body {
+        font-family: Arial, sans-serif;
+         background-color:#8B4513;
+         
+}
+
+#category-filter {
+    padding: 8px;
+    border: 1px solid #ccc;
+    background-color: #8B4513;
+    width:30%;
+    margin:20px auto;
+    border-radius: 10px;
+}
+.bookshelf{
+    max-width: 1200px;
+    margin:40px auto;
+    padding:20px;
+    background-color:peru;
+    border:1px solid #ddd;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.shelf-header{
+    background-color:#8B4513;
+    color:#fff;
+    padding:10px;
+    text-align: center;
+}
+.shelf-header h2{
+    margin:0;
+    font-style: normal;
+    font-size: 20PX;
+}
+.shelf {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color:#8B4513;
+  border: 2px solid black;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+}
+
+.book{
+    width:100%;
+    margin:20px;
+    display:inline-block;}
+    
+.book-cover {
+  width: 100%;
+  height: 200px;
+ 
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  display: flex;
+}
+
+
+.book-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+}
+
+.book-cover:hover {
+    transform: scale(1.05);
+}
+.book-info {
+    padding:10px;
+    text-align: center;
+}
+.book-info h3{ 
+    margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+
+
+.book:hover img {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+.search{
+    margin-bottom: 30px;
+    border-bottom: 2px solid black;
+    transition:.5s ease;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    width: 45%;
+    text-align: center;
+}
+.search:hover{
+    border-bottom: 3px solid saddlebrown;
+}
+.bx-search-alt-2{
+    font-size: 30px;
+    display: flex;
+    margin-top: 50px;
+    margin-bottom: auto;
+}
+.credentials input{
+    border: none;
+    outline:none;
+    background: none;
+    font-size: 18px;
+    color:black;
+    padding: 20px 10px 20px 5px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+}
+.credentials{
+    display: flex;
+}
+.credentials::placeholder{
+    color: black;
+}
+
+
+        </style>
+    </head>
+    
+    <body>
+        
+        </div>
+        <div class="bookshelf">
+            <div class="credentials">
+            <div class="search-container">
+                <div class="search">
+                    <span class="bx bx-search-alt-2"></span>
+                <input type="text" id="search-input" placeholder="Search for books...">
+                </div>
+            </div>
+                <select id="category-filter">
+                    <option value="">All Categories</option>
+                    <option value="fiction books">Fiction</option>
+                    <option value="non-fiction">Non-Fiction</option>
+                    <option value="biography">biography</option>
+                    <option value="poetry">poetry</option>
+                    <option value="harry potter">harry potter</option>
+                </select>
+            </div>
+            <div class="category" id="fictionCategory">
+      <div class="shelf-header">   <h2>FICTION BOOKS</h2></div>
+           <div class="shelf">
+                <div class="book" > 
+              <div class="book-cover">     <img src="MidnightsChildren.jpg"></div>
+              <div class="book-info">
+                <h3>MidnightsChildren</h3>
+              </div></div>
+                <div class="book" >
+                    <div class="book-cover"> <img src="scrared games.jpg"></div>
+                    <div class="book-info"><h3>scared games</h3></div></div>
+                <div class="book" > 
+                    <div class="book-cover"><img src="the god of small things.jpeg"></div>
+                    <div class="book-info"><h3>the god of small things</h3></div></div>
+                <div class="book" > 
+                    <div class="book-cover"><img src="the guide.jpg"></div>
+                    <div class="book-info"><h3>the guide</h3></div></div>
+                <div class="book" > 
+                    <div class="book-cover"><img src="the inheritance loss.jpeg"></div>
+                    <div class="book-info"><h3>the inheritance loss</h3></div></div>
+           </div></div>
+           <div class="category" id="nonFictionCategory">
+            <div class="shelf-header"><h2>NON FICTION BOOKS</h2></div>
+            <div class ="shelf">
+                <div class="book">
+                    <div class="book-cover"><img src="night nf.jpg"></div>
+                    <div class="book-info">
+                        <h3>NIGHT</h3>
+                    </div>
+
+                </div>
+                <div class="book">
+                    <div class="book-cover"><img src="hiroshima nf.jpeg"></div>
+                    <div class="book-info">
+                        <h3>HIROSHIMA</h3>
+                    </div>
+
+                </div>
+                <div class="book">
+                    <div class="book-cover"><img src="atomic habits nf.webp"></div>
+                    <div class="book-info">
+                        <h3>ATOMIC-HABBITS</h3>
+                    </div>
+
+                </div>
+                <div class="book">
+                    <div class="book-cover"><img src="in cold books nf.jpg"></div>
+                    <div class="book-info">
+                        <h3>IN COLD-BOOKS</h3>
+                    </div>
+
+                </div>
+                <div class="book">
+                    <div class="book-cover"><img src="silent spring nf.jpg"></div>
+                    <div class="book-info">
+                        <h3>SILENT-SPRINGS</h3>
+                    </div>
+
+                </div>
+
+
+            </div></div>
+            <div class="category"id ="biographyCategory">
+            <div class="shelf-header"><h2>BIOGRAPHY</h2></div>
+            <div class="shelf">
+                <div class="book">
+                    <div class="book-cover"><img src="geetanjali bb.jpeg"></div>
+                    <div class="book-info"><h3>RABINDRA NATH TAGORE</h3></div>
+                </div>
+                <div class="book">
+                    <div class="book-cover"><img src="malgudi days bb.webp"></div>
+                    <div class="book-info"><h3>R.K NARAYAN</h3></div>
+                </div>
+                <div class="book">
+                    <div class="book-cover"><img src="Wings_of_Fire bb.jpg"></div>
+                    <div class="book-info"><h3>A.P.J KALAM</h3></div>
+                </div>
+                <div class="book">
+                    <div class="book-cover"><img src="godan bb.jpeg"></div>
+                    <div class="book-info"><h3>MUNSI PREMCHNADRA</h3></div>
+                </div>
+                <div class="book">
+                    <div class="book-cover"><img src="madhushala bb.jpeg"></div>
+                    <div class="book-info"><h3>HARISHWASH RAI BACCHAN</h3></div>
+                </div>
+            </div></div>
+            <div class="category"id ="poetryCategory">
+            <div class="shelf-header"><h2>POETRY BOOKS</h2></div>
+            <div class="shelf">
+            <div class="book">
+                <div class="book-cover"><img src="stream of life poet.jpeg"></div>
+                <div class="book-info"><h3>STREAM OF LIFE</h3></div>
+            </div>
+            <div class="book">
+                <div class="book-cover"><img src="need ka nirman poet.jpeg"></div>
+                <div class="book-info"><h3>NEED KA NIRMAN</h3></div>
+            </div>
+            <div class="book">
+                <div class="book-cover"><img src="mahabharata pot.jpeg"></div>
+                <div class="book-info"><h3>MAHABHARATA</h3></div>
+            </div>
+            <div class="book">
+                <div class="book-cover"><img src="songs of kabir.jpeg"></div>
+                <div class="book-info"><h3>SONGS OF KABIR</h3></div>
+            </div>
+            <div class="book">
+                <div class="book-cover"><img src="pillow thoughts.jpeg"></div>
+                <div class="book-info"><h3>PILLOW THOUGHTS</h3></div>
+            </div></div></div>
+            <div class="category"id ="harryPotterCategory">
+            <div class="shelf-header"><h2>HARRY POTTER SERIES</h2></div>
+            <div class="shelf">
+                <div class="book">
+                    <div class="book-cover"><img src="part1.jpg"></div>
+                    <div class="book-info"><h3>PHILOSPER OF STONE</h3></div>
+                </div>
+                <div class="book">
+                    <div class="book-cover"><img src="part2.jpg"></div>
+                    <div class="book-info"><h3>CHAMBER OF SECRETS</h3></div>
+                </div>
+                <div class="book">
+                    <div class="book-cover"><img src="part 3.jpg"></div>
+                    <div class="book-info"><h3>THE PRISONER OF AZKABAN</h3></div>
+                </div>
+                <div class="book">
+                    <div class="book-cover"><img src="part 4.jpg"></div>
+                    <div class="book-info"><h3>THE GOBLET OF FIRE</h3></div>
+                </div>
+                <div class="book">
+                    <div class="book-cover"><img src="part 5.jpg"></div>
+                    <div class="book-info"><h3>THE ORDER OF PHOENIX</h3></div>
+                </div>
+                <div class="book">
+                    <div class="book-cover"><img src="part 6.jpg"></div>
+                    <div class="book-info"><h3>THE HALF-BLOOD PRINCE</h3></div>
+                </div>
+                <div class="book">
+                    <div class="book-cover"><img src="part 7.jpg"></div>
+                    <div class="book-info"><h3>THE DEATHLY HALLOW PART-1</h3></div>
+                </div>
+                <div class="book">
+                    <div class="book-cover"><img src="part 8.jpg"></div>
+                    <div class="book-info"><h3>THE DEATHLY HALLOW PART-2 </h3></div>
+                </div>
+
+            </div></div>
+        </div>
+        <script src="book.js"></script>
+           
+   
+        
+    </body>
+</html>

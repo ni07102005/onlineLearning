@@ -1,0 +1,123 @@
+body{
+    background:white;
+    min-height: 100vh;
+    background-image: url("wall.jpg");
+     background-repeat: no-repeat;
+    background-size: cover;
+     }
+      header{ 
+        position:absolute;
+        top:0;
+        left:0;
+        width:100%;
+        padding:30px 100px;
+        display : flex;
+        align-items: center;
+        justify-content:flex-start  ;
+        z-index:999;
+        background-color:black;
+        height:10%;
+    } 
+     .logo{
+        font-size: 32px;
+        margin-right: 250px;
+        color:black;
+
+     }
+    .navigation a{
+text-decoration: none;
+color:white;
+padding:6px 15px;
+border-radius: 20px;
+margin:0 10px;
+font-weight:600 ;
+ transition: all.5s;
+ font-size: 20px;;
+
+    }
+    .navigation a:hover{
+        color:#f9f9f9;
+        background-color: black;
+    }
+   
+    
+    section{
+        background: url('library-background.jpg') no-repeat center center/cover; /* Replace with your background image */
+    height: calc(100vh - 80px); /* Adjust the height to subtract the header's height */
+    padding-top: 100px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color:white;
+    margin-top: 10px;
+    margin-left: 98px;
+    } 
+    .heading{
+        background-color:transparent;
+    padding: 40px;
+    border-radius: 10px;
+    font-size: 100px;
+    font-weight: 400;
+    text-align: center;
+    align-items: center;
+
+}
+     .btn{
+        background-color:white;
+        color:brown;
+        padding: 15px 30px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 1.1em;
+        text-align: center;
+        display: inline-block;
+        
+        
+     }
+     .btn a:link{
+        text-decoration: none;
+        
+     }
+     .btn a:visited{
+        color: brown;
+     }
+     .btn a:hover{
+        text-decoration-line: none;
+        color: brown;
+
+     }
+
+     .dropdown {
+        position: relative;
+        display: inline-block;
+    }
+    
+    .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color:black;
+        min-width:60px;
+        box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+        z-index: 1;
+        font-size:1px;
+        font-family: sans-serif;
+        font-weight: 200;
+    }
+    
+    .dropdown-content a {
+        color:white;
+        padding: 5px 5px;
+        text-decoration: none;
+        display: block;
+        font-weight: 200;
+    }
+    
+    .dropdown-content a:hover {
+        background-color:black;
+        text-decoration: underline;
+    }
+    
+    .dropdown:hover .dropdown-content {
+        display: block;
+    }

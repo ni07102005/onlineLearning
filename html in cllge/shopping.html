@@ -1,0 +1,182 @@
+<!doctype html>
+<html>
+    <head>
+        <title>to shop</title>
+        <style>
+            body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+    header {
+    background-color: #333;
+    color: #fff;
+    width: 100%;
+    text-align: center;
+    padding: 20px 0;
+    margin-bottom: 20px;
+}
+
+.add-book {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.add-book h2 {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.add-book form {
+    display: flex;
+    flex-direction: column;
+}
+
+.add-book input {
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+.add-book button {
+    padding: 10px;
+    border: none;
+    background-color: #28a745;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.add-book button:hover {
+    background-color: #218838;
+}
+
+.book-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 90%;
+    max-width: 1200px;
+}
+
+.book-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.book-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.book-item h3 {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.book-item p {
+    margin: 5px 0;
+    color: #555;
+}
+
+.book-item .price {
+    font-size: 16px;
+    color: #333;
+    font-weight: bold;
+}
+
+.book-item button {
+    padding: 8px 15px;
+    border: none;
+    background-color: #28a745;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.book-item button img {
+    margin-right: 5px;
+}
+
+.book-item button:hover {
+    background-color: #218838;
+}
+        </style>
+    </head>
+
+    <body>
+        <header>
+            <h1>BOOK STORE</h1>
+        </header>
+        <section class="add-book">
+
+         <h2>add a new book</h2>
+         <form id="addBookForm">
+            <input type="text" id="title" placeholder="Book Title" required />
+        <input type="number" id="price" placeholder="Price" required />
+        <input type="text" id="image" placeholder="Image URL" required />
+        <button type="submit">add book</button>
+         </form>
+        </section>
+        <script>
+const books = [
+    { title: "harryPotter",  price: 400, image: "part1.jpg" },
+    { title: "geetanjali", price: 400, image:URL"geetanjali bb.jpeg"},
+    { title: "wings of fire",  price: 300, image: "book3.jpg" },
+    { title: "songs of kabir",  price: 150, image: "book4.jpg" },
+    { title: "night", price: 200, image: "book5.jpg" },
+    { title: "silent springs",  price: 150, image: "book6.jpg" },
+    { title: "in cold books",  price: 180, image: "book7.jpg" },
+    { title: "Madhushala", price: 450, image: "book8.jpg" }
+];
+
+// Function to load books into the page
+function loadBooks() {
+    const bookList = document.getElementById("book-list");
+    bookList.innerHTML = ''; // Clear existing books
+
+    books.forEach(book => {
+        const bookItem = document.createElement("div");
+        bookItem.className = "book-item";
+
+        bookItem.innerHTML = `
+            <img src="${book.image}" alt="${book.title}">
+            <h3>${book.title}</h3>
+            <p class="price">Price: ${book.price}</p>
+            <button type="button"><img src="cart-icon.png" alt="Cart Icon" width="16"> Buy</button>
+        `;
+
+        bookList.appendChild(bookItem);
+    });
+}
+
+// Load books on page load
+window.onload = loadBooks
+        </script>
+    </body>
+</html>
